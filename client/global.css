@@ -1,0 +1,108 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   */
+  :root {
+    /* Light theme: modern violet/indigo with teal accents */
+    --background: 0 0% 100%;
+    --foreground: 232 24% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 232 24% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 232 24% 12%;
+
+    --primary: 258 90% 60%; /* violet */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 226 40% 96%;
+    --secondary-foreground: 232 24% 12%;
+
+    --muted: 226 40% 96%;
+    --muted-foreground: 225 16% 46%;
+
+    --accent: 173 80% 40%; /* teal */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 225 25% 88%;
+    --input: 225 25% 88%;
+    --ring: 258 90% 60%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 232 24% 12%;
+    --sidebar-primary: 258 90% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 226 40% 96%;
+    --sidebar-accent-foreground: 232 24% 12%;
+    --sidebar-border: 225 25% 88%;
+    --sidebar-ring: 258 90% 60%;
+  }
+
+  .dark {
+    --background: 232 24% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 232 24% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 232 24% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 258 90% 70%;
+    --primary-foreground: 232 24% 12%;
+
+    --secondary: 232 24% 16%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 232 24% 16%;
+    --muted-foreground: 225 14% 70%;
+
+    --accent: 173 80% 45%;
+    --accent-foreground: 232 24% 12%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 232 24% 18%;
+    --input: 232 24% 18%;
+    --ring: 258 90% 70%;
+
+    --sidebar-background: 232 24% 10%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 258 90% 70%;
+    --sidebar-primary-foreground: 232 24% 12%;
+    --sidebar-accent: 232 24% 16%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 232 24% 18%;
+    --sidebar-ring: 258 90% 70%;
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+
+  * { @apply border-border; }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Outfit", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    background-image: radial-gradient(1200px 600px at 10% -10%, rgba(99,102,241,0.15), transparent), radial-gradient(800px 500px at 90% -20%, rgba(16,185,129,0.12), transparent);
+    background-attachment: fixed;
+  }
+
+  ::selection { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+}
