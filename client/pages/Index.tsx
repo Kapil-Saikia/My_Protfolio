@@ -63,7 +63,7 @@ export default function Index() {
         <section id="skills" className="container mt-16">
           <div className="rounded-2xl border bg-white/70 dark:bg-white/10 backdrop-blur p-8 shadow-sm dark:shadow-none">
             <h2 className="text-2xl font-bold">Skills</h2>
-            <ul className="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+            <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
               {[
                 { n: "Python", i: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
                 { n: "JavaScript", i: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
@@ -88,9 +88,9 @@ export default function Index() {
                 { n: "Git", i: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
                 { n: "GitHub", i: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" },
               ].map((s) => (
-                <li key={s.n} className="flex items-center gap-3 rounded-xl border bg-white/60 dark:bg-white/5 p-3">
+                <li key={s.n} className="min-w-0 w-full flex items-center gap-3 rounded-xl border bg-white/60 dark:bg-white/5 p-3">
                   <img src={s.i} alt={s.n} className="h-6 w-6 object-contain" />
-                  <span className="text-sm font-medium">{s.n}</span>
+                  <span className="min-w-0 truncate text-sm font-medium">{s.n}</span>
                 </li>
               ))}
             </ul>

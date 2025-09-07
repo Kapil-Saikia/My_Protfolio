@@ -4,6 +4,8 @@ import path from "path";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  // Dynamic base: default "/" (Render/Netlify). For GitHub Pages set env VITE_BASE="/My_Protfolio/".
+  base: process.env.VITE_BASE ?? "/",
   server: {
     host: "::",
     port: 8080,
